@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "RealEstateAI",
+  "description": "RealEstateAI \u2014 AI-powered real estate analytics. Property valuation, market predictions, and automated property management tools.",
+  "url": "https://franciscoderek7.github.io/realestateai",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "offers": {
+    "@type": "AggregateOffer",
+    "priceCurrency": "USD",
+    "lowPrice": "99",
+    "highPrice": "2499"
+  }
+}
